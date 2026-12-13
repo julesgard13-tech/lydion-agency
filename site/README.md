@@ -26,10 +26,10 @@ site/
 ├── script.js             # curseur avant/après, révélations, formulaire-maquette
 ├── worker.js             # Worker Cloudflare servant les assets statiques
 └── assets/               # images générées, optimisées pour le web
-    ├── hero-cafe.jpg
-    ├── restaurant.jpg
-    ├── pilates.jpg
-    └── artisan.jpg
+    ├── hero-cafe.webp
+    ├── restaurant.webp
+    ├── pilates.webp
+    └── artisan.webp
 ```
 
 ## Déploiement
