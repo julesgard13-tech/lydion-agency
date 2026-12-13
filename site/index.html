@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lydion — Sites web premium pour commerces locaux à Marseille · 200 €</title>
+<meta name="description" content="Lydion crée des sites vitrines premium pour restaurants, cafés, studios de pilates, artisans et commerces locaux autour de Marseille. Offre de lancement portfolio : 200 €, hébergement gratuit, sans abonnement mensuel obligatoire.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23221812'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23C68A3C' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<div class="topbar">
+  <p><strong>Offre de lancement portfolio :</strong> votre site vitrine premium à <strong>200&nbsp;€</strong>, pour les premiers clients uniquement.</p>
+  <a href="#demande">Demander ma maquette</a>
+</div>
+
+<header class="site-header">
+  <a class="brand" href="#" aria-label="Lydion — retour en haut">
+    <span class="brand-mark" aria-hidden="true">L</span>
+    <span class="brand-name">Lydion</span>
+  </a>
+  <nav class="main-nav" aria-label="Navigation principale">
+    <a href="#pourquoi">Pourquoi Lydion</a>
+    <a href="#commerces">Pour qui</a>
+    <a href="#offre">Offre 200&nbsp;€</a>
+    <a href="#realisation">Réalisation</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-small btn-dark header-cta" href="#demande">Ma maquette</a>
+</header>
+
+<main id="contenu">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Marseille &amp; alentours · Commerces locaux</p>
+      <h1>Votre commerce mérite un site <em>aussi beau</em> que votre devanture.</h1>
+      <p class="lead">Lydion crée des sites vitrines premium pour restaurants, cafés, studios de pilates, artisans et boutiques du coin. Design soigné, mise en ligne clé en main, hébergement gratuit — pour <strong>200&nbsp;€</strong> pendant l’offre de lancement.</p>
+      <div class="hero-actions">
+        <a class="btn btn-caramel" href="#demande">Demander ma maquette</a>
+        <a class="btn btn-ghost" href="#avant-apres">Voir la transformation</a>
+      </div>
+      <ul class="hero-points">
+        <li>Sans abonnement mensuel obligatoire</li>
+        <li>Hébergement 0&nbsp;€/mois</li>
+        <li>Un seul interlocuteur, local</li>
+      </ul>
+    </div>
+    <figure class="hero-media reveal">
+      <img src="/assets/hero-cafe.jpg" alt="Commerçante souriante avec une tablette devant son café baigné de lumière dorée à Marseille" width="1600" height="1067" fetchpriority="high">
+      <figcaption class="hero-badge">
+        <span class="hero-badge-price">200&nbsp;€</span>
+        <span>offre portfolio<br>premiers clients</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- DEMANDE / FORMULAIRE -->
+  <section class="section demande" id="demande" aria-labelledby="demande-titre">
+    <div class="demande-grid">
+      <div class="reveal">
+        <p class="eyebrow">Premier pas, sans engagement</p>
+        <h2 id="demande-titre">Décrivez votre commerce, recevez une <em>maquette</em>.</h2>
+        <p class="lead">Dites-moi qui vous êtes et ce que vous vendez : je vous prépare une première maquette de votre futur site. Vous ne payez que si le résultat vous plaît et que nous décidons de le mettre en ligne.</p>
+        <ul class="check-list">
+          <li>Maquette personnalisée avec votre nom et vos couleurs</li>
+          <li>Prix annoncé dès le départ : 200&nbsp;€, pas de surprise</li>
+          <li>Vous gardez la main : rien n’est publié sans votre accord</li>
+        </ul>
+      </div>
+      <form class="card form-card reveal" id="form-demande" novalidate>
+        <h3>Demande de maquette</h3>
+        <div class="field">
+          <label for="f-nom">Votre prénom</label>
+          <input id="f-nom" name="nom" type="text" autocomplete="given-name" placeholder="Ex. : Camille" required>
+        </div>
+        <div class="field">
+          <label for="f-commerce">Nom de votre commerce</label>
+          <input id="f-commerce" name="commerce" type="text" autocomplete="organization" placeholder="Ex. : Café des Oliviers" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-type">Type d’activité</label>
+            <select id="f-type" name="type">
+              <option>Restaurant / café</option>
+              <option>Pilates / bien-être</option>
+              <option>Artisan / BTP</option>
+              <option>Boutique / commerce</option>
+              <option>Autre activité locale</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-ville">Ville</label>
+            <input id="f-ville" name="ville" type="text" autocomplete="address-level2" placeholder="Ex. : Marseille">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-contact">E-mail ou téléphone pour la réponse</label>
+          <input id="f-contact" name="contact" type="text" autocomplete="email" placeholder="Ex. : camille@exemple.fr">
+        </div>
+        <div class="field">
+          <label for="f-message">Ce que vous aimeriez sur votre site <span class="optional">(optionnel)</span></label>
+          <textarea id="f-message" name="message" rows="3" placeholder="Menu, réservation, horaires, photos, devis…"></textarea>
+        </div>
+        <button class="btn btn-caramel btn-block" type="submit">Composer ma demande</button>
+        <p class="form-note" id="form-note">Maquette de démonstration : le bouton compose votre demande ci-dessous, prête à copier. Les coordonnées de réception restent à brancher avant l’ouverture commerciale.</p>
+        <div class="form-output" id="form-output" hidden>
+          <label for="f-resultat">Votre demande, prête à envoyer</label>
+          <textarea id="f-resultat" rows="7" readonly></textarea>
+          <button class="btn btn-dark btn-block" type="button" id="btn-copier">Copier la demande</button>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- POURQUOI -->
+  <section class="section" id="pourquoi" aria-labelledby="pourquoi-titre">
+    <div class="section-head reveal">
+      <p class="eyebrow">Pourquoi Lydion</p>
+      <h2 id="pourquoi-titre">Un site premium, <em>sans</em> le prix d’une agence classique.</h2>
+      <p class="lead">Je suis étudiant entrepreneur et je constitue mon portfolio : c’est pour cela que les premiers sites sont à 200&nbsp;€. Vous profitez du prix, je profite d’une belle réalisation à montrer.</p>
+    </div>
+    <div class="cards-grid">
+      <article class="card check-card reveal">
+        <span class="check" aria-hidden="true">✓</span>
+        <h3>Prix portfolio : 200&nbsp;€</h3>
+        <p>Un tarif de lancement réservé aux premiers clients, annoncé clairement dès le départ. Pas de devis flou, pas de frais cachés.</p>
+      </article>
+      <article class="card check-card reveal">
+        <span class="check" aria-hidden="true">✓</span>
+        <h3>Hébergement 0&nbsp;€/mois</h3>
+        <p>Votre site est hébergé gratuitement, sans abonnement mensuel obligatoire. Seul le nom de domaine, si vous en voulez un, reste à votre charge.</p>
+      </article>
+      <article class="card check-card reveal">
+        <span class="check" aria-hidden="true">✓</span>
+        <h3>Design premium</h3>
+        <p>Typographies élégantes, grandes photos, mise en page respirante : un site qui inspire confiance dès la première seconde, sur mobile comme sur ordinateur.</p>
+      </article>
+      <article class="card check-card reveal">
+        <span class="check" aria-hidden="true">✓</span>
+        <h3>Interlocuteur unique et local</h3>
+        <p>Vous parlez à une seule personne, basée vers Marseille, qui connaît les commerces du coin et répond simplement, sans jargon.</p>
+      </article>
+      <article class="card check-card reveal">
+        <span class="check" aria-hidden="true">✓</span>
+        <h3>Mise en ligne clé en main</h3>
+        <p>Textes, photos, horaires, boutons d’appel et d’itinéraire : je m’occupe de tout, vous n’avez qu’à valider.</p>
+      </article>
+      <article class="card check-card reveal">
+        <span class="check" aria-hidden="true">✓</span>
+        <h3>Pensé pour vos clients</h3>
+        <p>Appeler, réserver, trouver l’adresse, consulter la carte ou les tarifs : chaque page guide vos visiteurs vers l’action qui compte.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- COMMERCES -->
+  <section class="section section-alt" id="commerces" aria-labelledby="commerces-titre">
+    <div class="section-head reveal">
+      <p class="eyebrow">Pour quels commerces</p>
+      <h2 id="commerces-titre">Des sites taillés pour <em>votre</em> métier.</h2>
+    </div>
+    <div class="cards-grid cards-3">
+      <article class="card photo-card reveal">
+        <img src="/assets/restaurant.jpg" alt="Intérieur chaleureux d’un restaurant avec tables dressées et lumière dorée" width="1000" height="667" loading="lazy">
+        <div class="photo-card-body">
+          <h3>Restaurants &amp; cafés</h3>
+          <ul class="mini-checks">
+            <li>Menu et carte toujours à jour</li>
+            <li>Réservation et appel en un geste</li>
+            <li>Photos qui donnent faim</li>
+          </ul>
+          <a class="text-link" href="#demande">Je veux ce site →</a>
+        </div>
+      </article>
+      <article class="card photo-card reveal">
+        <img src="/assets/pilates.jpg" alt="Studio de pilates lumineux aux tons crème et caramel" width="1000" height="667" loading="lazy">
+        <div class="photo-card-body">
+          <h3>Pilates &amp; bien-être</h3>
+          <ul class="mini-checks">
+            <li>Cours, tarifs et planning clairs</li>
+            <li>Ambiance apaisante et premium</li>
+            <li>Prise de rendez-vous simplifiée</li>
+          </ul>
+          <a class="text-link" href="#demande">Je veux ce site →</a>
+        </div>
+      </article>
+      <article class="card photo-card reveal">
+        <img src="/assets/artisan.jpg" alt="Artisan au travail dans un atelier baigné de lumière chaude" width="1000" height="667" loading="lazy">
+        <div class="photo-card-body">
+          <h3>Artisans &amp; BTP</h3>
+          <ul class="mini-checks">
+            <li>Réalisations en photos avant/après</li>
+            <li>Zone d’intervention claire</li>
+            <li>Demande de devis en un clic</li>
+          </ul>
+          <a class="text-link" href="#demande">Je veux ce site →</a>
+        </div>
+      </article>
+    </div>
+    <p class="illustration-note">Visuels d’illustration générés pour cette maquette.</p>
+  </section>
+
+  <!-- AVANT / APRES -->
+  <section class="section" id="avant-apres" aria-labelledby="aa-titre">
+    <div class="section-head reveal">
+      <p class="eyebrow">Avant / après</p>
+      <h2 id="aa-titre">Faites glisser : <em>voilà</em> la différence.</h2>
+      <p class="lead">À gauche, la présence en ligne que voient vos clients aujourd’hui. À droite, celle que Lydion peut vous offrir. Maquette d’illustration.</p>
+    </div>
+    <div class="compare reveal" id="compare">
+      <div class="compare-pane compare-after" aria-hidden="true">
+        <div class="mock mock-after">
+          <div class="mock-bar"><span></span><span></span><span></span><em>cafe-des-oliviers.fr</em></div>
+          <div class="mock-hero">
+            <img src="/assets/restaurant.jpg" alt="" width="1000" height="667" loading="lazy">
+            <div class="mock-hero-text">
+              <p class="mock-eyebrow">Marseille · Depuis 2012</p>
+              <p class="mock-title">Café des Oliviers</p>
+              <p class="mock-sub">Cuisine de saison, terrasse ombragée, produits du marché.</p>
+              <span class="mock-btn">Réserver une table</span>
+            </div>
+          </div>
+          <div class="mock-row"><span>Menu du jour</span><span>Horaires</span><span>Nous trouver</span></div>
+        </div>
+      </div>
+      <div class="compare-pane compare-before" id="compare-before" aria-hidden="true">
+        <div class="mock mock-before">
+          <div class="mock-bar"><span></span><span></span><span></span><em>page-annuaire-exemple</em></div>
+          <div class="mock-dull">
+            <p class="mock-dull-title">CAFE DES OLIVIERS</p>
+            <p>Restaurant — Marseille</p>
+            <p>Adresse : voir annuaire</p>
+            <p>Horaires : non renseignés</p>
+            <p>Photos : aucune</p>
+            <p class="mock-dull-note">Aucun site officiel. Vos clients repartent sans réserver.</p>
+          </div>
+        </div>
+      </div>
+      <span class="compare-label label-before" aria-hidden="true">Avant</span>
+      <span class="compare-label label-after" aria-hidden="true">Après</span>
+      <div class="compare-handle" id="compare-handle" aria-hidden="true"><span>‹ ›</span></div>
+      <input class="compare-range" id="compare-range" type="range" min="0" max="100" value="50" aria-label="Curseur avant après : déplacez pour comparer l’ancienne présence en ligne et le nouveau site">
+    </div>
+  </section>
+
+  <!-- OFFRE -->
+  <section class="section section-dark" id="offre" aria-labelledby="offre-titre">
+    <div class="offre-grid">
+      <div class="reveal">
+        <p class="eyebrow eyebrow-light">Offre de lancement</p>
+        <h2 id="offre-titre">Votre site vitrine premium pour <em>200&nbsp;€</em>.</h2>
+        <p class="lead lead-light">Un prix volontairement très bas, le temps de constituer mon portfolio avec de belles réalisations locales. Les places sont limitées aux premiers clients : ensuite, le tarif montera.</p>
+        <a class="btn btn-caramel" href="#demande">Réserver ma place</a>
+      </div>
+      <div class="card offre-card reveal">
+        <p class="offre-price"><span>200&nbsp;€</span> <small>une seule fois</small></p>
+        <ul class="check-list">
+          <li>Site vitrine premium, adapté mobile et ordinateur</li>
+          <li>Pages essentielles : accueil, prestations ou menu, contact</li>
+          <li>Photos, horaires, adresse et boutons d’appel / itinéraire</li>
+          <li>Formulaire ou liens de réservation selon votre activité</li>
+          <li>Mise en ligne clé en main</li>
+          <li>Hébergement gratuit, sans abonnement mensuel obligatoire</li>
+        </ul>
+        <p class="offre-note">À votre charge uniquement si vous le souhaitez : votre nom de domaine (par exemple <em>votre-commerce.fr</em>), acheté à votre nom. Sans domaine, votre site reste accessible via une adresse gratuite.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REALISATION -->
+  <section class="section" id="realisation" aria-labelledby="rea-titre">
+    <div class="rea-grid">
+      <div class="card rea-card reveal">
+        <p class="eyebrow">Réalisation</p>
+        <h2 id="rea-titre">Solo Pa&amp;Ti, cabinet bien-être.</h2>
+        <p>Le premier site conçu par Lydion : un cabinet de bien-être entre Marseille et Martigues, avec une identité crème et caramel, des prestations présentées en cartes, un avant/après interactif et une réservation mise en avant.</p>
+        <a class="btn btn-dark" href="https://solopati.site" target="_blank" rel="noopener">Visiter solopati.site</a>
+      </div>
+      <div class="rea-points reveal">
+        <h3>Ce que ce projet montre</h3>
+        <ul class="check-list">
+          <li>Une identité visuelle chaleureuse et cohérente</li>
+          <li>Des prestations lisibles, pensées pour convertir</li>
+          <li>Un élément interactif qui démontre le savoir-faire</li>
+          <li>Un site rapide, hébergé gratuitement</li>
+        </ul>
+        <p class="rea-note">Votre commerce pourrait être la prochaine réalisation du portfolio — au tarif de lancement de 200&nbsp;€.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTOIRE -->
+  <section class="section section-alt" id="histoire" aria-labelledby="histoire-titre">
+    <div class="story-grid">
+      <div class="story-portrait reveal" aria-hidden="true">
+        <span class="story-initial">J</span>
+        <span class="story-name">Jules</span>
+        <span class="story-role">Fondateur de Lydion</span>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">Qui suis-je</p>
+        <h2 id="histoire-titre">Étudiant entrepreneur, <em>passionné</em> par les commerces d’ici.</h2>
+        <p>Je m’appelle Jules, je suis étudiant vers Marseille et je lance Lydion en parallèle de mes études. J’ai déjà créé le site d’un cabinet de bien-être familial, et je veux maintenant aider d’autres commerces locaux à avoir une présence en ligne à la hauteur de leur travail.</p>
+        <p>Pour constituer mon portfolio, je propose mes premiers sites à 200&nbsp;€ : vous bénéficiez d’un site premium à prix doux, et moi, je construis des réalisations dont je suis fier. Tout le monde y gagne.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-titre">
+    <div class="section-head reveal">
+      <p class="eyebrow">Questions fréquentes</p>
+      <h2 id="faq-titre">Tout ce que vous vous <em>demandez</em>.</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>Pourquoi seulement 200&nbsp;€ ?</summary>
+        <p>Parce que je suis étudiant entrepreneur et que je constitue mon portfolio. Les premiers clients bénéficient d’un tarif de lancement très bas en échange d’une place dans mes réalisations. Une fois le portfolio constitué, le prix augmentera.</p>
+      </details>
+      <details>
+        <summary>L’hébergement est-il vraiment gratuit ?</summary>
+        <p>Oui. Votre site statique est hébergé sur une infrastructure gratuite, sans abonnement mensuel obligatoire de ma part. C’est ce qui permet de proposer un site premium à 200&nbsp;€ sans frais récurrents.</p>
+      </details>
+      <details>
+        <summary>Et le nom de domaine ?</summary>
+        <p>Si vous voulez une adresse à votre nom, comme <em>votre-commerce.fr</em>, vous l’achetez directement à votre nom auprès d’un registraire : vous en restez propriétaire. Je m’occupe ensuite de le connecter à votre site. Sans domaine, le site reste accessible via une adresse gratuite.</p>
+      </details>
+      <details>
+        <summary>En combien de temps mon site sera-t-il prêt ?</summary>
+        <p>Je commence par vous montrer une maquette personnalisée. Une fois le design validé et vos contenus réunis (textes, photos, horaires), la mise en ligne suit rapidement. Je vous annoncerai un calendrier clair avant de commencer, adapté à votre projet et à mes études.</p>
+      </details>
+      <details>
+        <summary>Puis-je demander des modifications ensuite ?</summary>
+        <p>Bien sûr : horaires, menu, tarifs, photos… Les petites mises à jour font partie de la vie d’un site. Nous conviendrons ensemble de la formule la plus simple pour vous, sans abonnement imposé.</p>
+      </details>
+      <details>
+        <summary>Le site m’appartient-il ?</summary>
+        <p>Oui, c’est votre site, pour votre commerce. Votre nom de domaine est à votre nom, et vos contenus restent les vôtres. L’objectif est que vous soyez autonome et jamais prisonnier d’un prestataire.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section cta-final" aria-labelledby="cta-titre">
+    <div class="cta-box reveal">
+      <h2 id="cta-titre">Prêt à offrir à votre commerce le site qu’il mérite ?</h2>
+      <p>Demandez votre maquette personnalisée et profitez de l’offre de lancement à 200&nbsp;€, réservée aux premiers clients.</p>
+      <a class="btn btn-caramel btn-large" href="#demande">Demander ma maquette</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <p class="brand brand-footer"><span class="brand-mark" aria-hidden="true">L</span> <span class="brand-name">Lydion</span></p>
+      <p>Agence de création de sites web pour commerces locaux, vers Marseille. Sites premium, hébergement gratuit, prix de lancement portfolio : 200&nbsp;€.</p>
+    </div>
+    <nav aria-label="Liens de pied de page">
+      <h3>Explorer</h3>
+      <a href="#pourquoi">Pourquoi Lydion</a>
+      <a href="#commerces">Pour qui</a>
+      <a href="#offre">Offre 200&nbsp;€</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div>
+      <h3>Réalisation</h3>
+      <a href="https://solopati.site" target="_blank" rel="noopener">Solo Pa&amp;Ti — solopati.site</a>
+      <a href="#demande">Demander une maquette</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="annee">2026</span> Lydion — Maquette de démonstration.</p>
+    <a href="/mentions-legales.html">Mentions légales</a>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>
