@@ -181,11 +181,16 @@ input:focus,select:focus,textarea:focus{border-color:var(--caramel);outline:3px 
 .footer-bottom a{margin:0}
 
 /* Révélation au défilement */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.visible{opacity:1;transform:none}
+/* Amélioration progressive : contenu visible par défaut, même sans JavaScript.
+   L'état masqué initial n'est activé que si le JS peut révéler (html.js-reveal),
+   avec un filet de sécurité CSS qui force l'affichage après 2,5 s quoi qu'il arrive. */
+.reveal{opacity:1;transform:none}
+html.js-reveal .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;animation:reveal-safety .01s linear 2.5s forwards}
+html.js-reveal .reveal.visible{opacity:1;transform:none;animation:none}
+@keyframes reveal-safety{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
+  .reveal,html.js-reveal .reveal{opacity:1;transform:none;transition:none;animation:none}
   .btn,.check-card,.photo-card{transition:none}
 }
 

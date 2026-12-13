@@ -18,6 +18,10 @@
       });
     }, { threshold: 0.12 });
     reveals.forEach(function (el) { io.observe(el); });
+    // Filet de sécurité : tout devient visible, même si l'observer ne se déclenche pas
+    window.setTimeout(function () {
+      reveals.forEach(function (el) { el.classList.add("visible"); });
+    }, 1500);
   } else {
     reveals.forEach(function (el) { el.classList.add("visible"); });
   }

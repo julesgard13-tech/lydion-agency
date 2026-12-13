@@ -48,3 +48,12 @@ les images devront être ajoutées au dépôt par un push Git classique si on ve
 - Coordonnées officielles de réception des demandes (brancher le formulaire).
 - Mentions légales complètes (forme juridique, immatriculation, adresse).
 - Éventuel nom de domaine propre à Lydion.
+
+## Anti-page-blanche (correctif du 2026-12-13)
+
+- Contenu visible par défaut sans JavaScript : l'état masqué des animations
+  `.reveal` n'est activé que si `IntersectionObserver` est disponible
+  (`html.js-reveal`), avec filet de sécurité JS (1,5 s) et CSS (2,5 s).
+- Cache : HTML toujours revalidé (`no-cache, must-revalidate`) via `worker.js` ;
+  CSS/JS/images versionnés dans le HTML (`?v=20261213-2`, à incrémenter à chaque
+  modification) et mis en cache long en `immutable`.
